@@ -1,10 +1,12 @@
-![Cover](cover.png)
+![Bilingual study and exam planner Excel template for students 雙語學習與考試計劃表範本](cover.png)
 
 # Bilingual Study & Exam Planner — Excel & Google Sheets Template / 雙語學習與考試計劃表範本
 
 A bilingual (English / 繁體中文) Excel and Google Sheets template for students to plan exams, assignments, grades, study schedule and revision progress in one place.
 
 一款雙語（English / 繁體中文）Excel 與 Google Sheets 範本，協助學生在同一份試算表中計劃考試、功課、成績、溫習時間表與溫習進度。
+
+Format: editable .xlsx spreadsheet, no macros — open in Microsoft Excel or Google Sheets. / 格式：可編輯 .xlsx 試算表，不含巨集，可用 Microsoft Excel 或 Google Sheets 開啟。
 
 ## Free Full Version / 免費完整版
 
